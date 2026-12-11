@@ -666,12 +666,12 @@ class Motifs:
             set(motif.name.split(",")) if split_tf else {motif.name} for motif in self.all_motifs
         ]  # split the TFs by comma (for cistarget motif collection)
 
-        # If there is a motif_name_func, use it to convert motif names to the desired format (remove \t, _ etc.)
-        self.names = (
-            [set([motif_name_func(m) for m in motif]) for motif in self.names]
-            if motif_name_func is not None
-            else self.names
-        )
+        # # If there is a motif_name_func, use it to convert motif names to the desired format (remove \t, _ etc.)
+        # self.names = (
+        #     [set([motif_name_func(m) for m in motif]) for motif in self.names]
+        #     if motif_name_func is not None
+        #     else self.names
+        # )
 
         # a non-duplicated set of motif names by TF
 
